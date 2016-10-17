@@ -1,8 +1,6 @@
 ====[[Home]]====
 * [[Ozone Info]]
 ** [[Ozone Platform (OZP) Vision]]
-** [[Backlog]]
-** [[Roadmap]]
 **[[508 Best Practices]]
 ** [[Taxonomy]]
 ** [[Workflows]]
