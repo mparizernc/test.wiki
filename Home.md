@@ -15,4 +15,4 @@ Application Search and Discovery with client side app integration .
   * Direct links to these Groups can also be found [here](https://ozone.nextcentury.com).
 
 ### Ozone Web Page ###
-* [Ozone Presented by Next Century](https://ozone.nextcentury.com) https://ozone.nextcentury.com
+* [Ozone Presented by Next Century](https://ozone.nextcentury.com) 
