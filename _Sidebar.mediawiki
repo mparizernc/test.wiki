@@ -7,7 +7,6 @@
 * [[Processes]]
 ** [[Developer_Setup]]
 ** [[CI and Release Process]]
-** [[Dev Process]]
 ** [https://github.com/ozoneplatform/ozp-ansible Deploying OZP]
 * [[Help for Developers]]
 ** [[Frontend Developer Guide]]
