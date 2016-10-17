@@ -6,7 +6,6 @@
 ** [[Workflows]]
 * [[Processes]]
 ** [[Developer_Setup]]
-** [[Developer_Metrics_Setup]]
 ** [[CI and Release Process]]
 ** [[Dev Process]]
 ** [https://github.com/ozoneplatform/ozp-ansible Deploying OZP]
